@@ -1039,7 +1039,7 @@ class Float(Number):
                 # it's a hexadecimal (coming from a pickled object)
                 # assume that it is in standard form
                 num = list(num)
-                num[1] = long(num[1], 16)
+                num[1] = long(num[1].rstrip('L'), 16)
                 _mpf_ = tuple(num)
             else:
                 if len(num) == 4:
